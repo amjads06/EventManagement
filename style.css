@@ -1,0 +1,385 @@
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --blue: rgb(28, 28, 94);
+}
+
+
+/* navigation */
+
+#navbar {
+    background-color: rgba(0, 0, 0, 0.696);
+    position: fixed;
+    z-index: 10;
+    color: white;
+    width: 100%;
+}
+
+#navA {
+    color: aliceblue;
+}
+
+#navbarNav {
+    margin-right: 30px;
+}
+
+#navbarNav li {
+    margin-left: 80px;
+    font-size: 18px;
+
+}
+
+#navbarNav a {
+    color: white;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #ffffff;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+
+.nav-link:hover {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+
+.brandName {
+    font-family: "Playwrite DE Grund", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 800;
+    position: relative;
+    top: 15px;
+    margin-left: 3px;
+}
+
+.brandName sub {
+
+    font-weight: 400;
+}
+
+.navbar a~button {
+    background-color: rgba(255, 255, 255, 0.308);
+    color: white;
+}
+
+
+/* Home */
+
+
+/* .home {
+    background-image: url(./media/events/wedding-dreamz-iZit-SCQAdA-unsplash.jpg);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+} */
+
+.carousel-item>img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+.home {
+    background-color: rgba(0, 0, 0, 0.664);
+}
+
+.textHome {
+    position: absolute;
+    z-index: 9;
+    padding: 0px 200px;
+    padding-top: 180px;
+    color: rgb(255, 255, 255);
+}
+
+.textHome p {
+    padding: 10px 240px;
+    font-size: 17px;
+}
+
+.textHome h1 {
+    font-size: 85px;
+}
+
+.glass-btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    backdrop-filter: blur(8px);
+
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease-in-out;
+}
+
+.glass-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    color: #000;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.home a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+
+/* About us */
+
+.contents {
+    /* background-image: linear-gradient(to bottom, rgb(10, 32, 60), rgb(39, 38, 38)); */
+    background-color: white;
+    color: var(--blue);
+}
+
+.about {
+    padding-top: 80px;
+}
+
+.underline {
+    background-color: var(--blue);
+    width: 100%;
+    height: 1px;
+}
+
+.heading {
+    font-size: 20px;
+}
+
+
+.textAbout h1 {
+    padding-top: 30px;
+    font-size: 75px;
+}
+
+.textAbout p {
+
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 40px;
+}
+
+
+.num {
+    font-family: "Funnel Sans", sans-serif;
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.num h1 {
+    font-family: "Funnel Sans", sans-serif;
+    font-size: 25px;
+}
+
+
+/* Services */
+
+.services {
+    padding-top: 110px;
+}
+
+.textServices h1 {
+    padding-top: 30px;
+    font-size: 68px;
+}
+
+.textServices p {
+
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 40px;
+}
+
+.card>img {
+    object-fit: cover
+}
+
+.card>.serCard {
+    position: absolute;
+    z-index: 8;
+    color: white;    
+}
+
+.card>.serCard h1 {
+    font-size: 30px;
+    font-weight: 400;
+    padding: 12px 5px;
+    
+}
+
+.card>.serCard p {
+    font-size: 16px;
+    font-weight: 300;
+    padding-bottom: 10px;
+    display: none;
+}
+
+.card:hover .serCard p {
+    display: block;
+
+}
+
+.card:hover .serCard {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+}
+
+
+/* testimonials */
+
+
+.testimonials {
+    padding-top: 110px;
+}
+
+
+.textTestimonials h1 {
+    padding-top: 30px;
+    font-size: 68px;
+}
+
+.testiCard p{
+    font-size:25px;
+    font-weight: 400;
+    text-align: justify;
+    color: var(--blue);
+}
+
+.testiCard h5,h6{
+    color: var(--blue);
+}
+
+.star{
+    justify-content: center;
+    align-items: center;
+    padding-left: 50px;
+    
+}
+.star i{
+    margin-left: 3px;
+    color: rgb(231, 197, 28);
+}
+
+
+
+
+
+
+/* Footer */
+
+footer{
+    background-color: #000;
+    color: rgba(255, 255, 255, 0.796);
+    padding: 30px;
+}
+
+.footerContact p{
+    margin: 0;
+    padding-bottom:5px;
+    font-size: 15px;
+
+}
+
+.footerContact{
+    padding-left: 70px;
+}
+
+.footerContact a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.796) ;
+    font-weight: 900;
+}
+
+
+.contactIcons ul>li{
+     list-style:none ;
+}
+
+.contactIcons{
+    margin-left:5px;
+}
+
+.contactIcons i{
+    color: rgba(255, 255, 255, 0.796) ;
+    font-size: 25px;
+    padding-top: 20px;
+}
+
+
+.pages ul{
+    list-style: none;
+}
+
+.pages li{
+    padding-bottom: 10px;
+}
+
+.pages a{
+    text-decoration: none;
+    color:rgba(255, 255, 255, 0.796) ;
+    font-size: 18px;
+    font-weight: 600;
+    padding-top: 20px;
+}
+
+
+
+
+/* media Queries */
+
+@media (max-width:700px) {
+
+    .textHome {
+        padding: 0;
+    }
+
+    .textHome p {
+        display: none;
+    }
+
+    .textHome h1 {
+        font-size: 48px;
+        padding-top: 150px;
+        padding-bottom: 20px;
+    }
+
+    .carousel-item img {
+        height: 500px;
+    }
+
+    .textAbout h1 {
+        font-size: 40px;
+        font-weight: 700;
+    }
+    .textServices h1 {
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+
+    .footerText{
+        display: none;
+    }
+
+    .footerContact{
+        padding-top: 20px;
+    }
+
+    .pages{
+        padding-top: 30px;
+        margin-left: -70px;
+    }
+}
